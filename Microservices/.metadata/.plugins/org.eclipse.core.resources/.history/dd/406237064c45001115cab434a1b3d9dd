@@ -1,0 +1,13 @@
+package com.app;
+
+@RestController
+public class OrderController {
+
+    @Autowired
+    private UserClient userClient;
+
+    @GetMapping("/order")
+    public String getOrder() {
+        return "Order Service → " + userClient.getUser();
+    }
+}

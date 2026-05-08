@@ -1,0 +1,55 @@
+1:15:07 Tab7 PageLoad
+1:15:10 Tab7 StartNav122 #typed
+1:15:10 Tab7 FinishNav122
+1:15:10 Tab7 PageLoad
+1:15:20 Tab7 StartNav123 #typed
+1:15:20 Tab7 FinishNav123
+1:15:20 Tab7 PageLoad
+1:15:41 Tab7 StartNav124 #typed
+1:15:41 Tab7 FinishNav124
+1:15:41 Tab7 PageLoad
+1:15:44 Tab7 StartNav125 #typed
+1:15:44 Tab7 FinishNav125
+1:15:44 Tab7 PageLoad
+1:15:45 Microsoft.NewBrowser_Popup
+1:15:45 Microsoft.BrowserList.AddBrowser
+1:15:45 Browser8 Insert active Tab8 at 0
+1:15:45 Tab8 StartNav126 #auto_toplevel
+1:15:45 Tab8 StartNav127 #typed
+1:15:45 Tab8 FinishNav126
+1:15:45 Tab8 PageLoad
+1:15:45 Tab8 FinishNav127
+1:15:45 Tab8 PageLoad
+1:15:45 Tab7 StartNav128 #typed
+1:15:45 Tab7 FinishNav128 ERR_ABORTED
+1:15:45 Tab7 StartNav129 #typed
+1:15:45 Tab7 FinishNav129
+1:15:45 Tab7 PageLoad
+1:15:46 Tab8 StartNav130 #typed
+1:15:46 Tab8 FinishNav130
+1:15:46 Tab8 PageLoad
+1:16:55 Tab7 StartNav131 #typed
+1:16:55 Tab7 FinishNav131
+1:16:55 Tab7 PageLoad
+1:17:55 Tab7 StartNav132 #typed
+1:17:55 Tab7 FinishNav132
+1:17:55 Tab7 PageLoad
+1:18:38 Tab7 StartNav133 #typed
+1:18:38 Tab7 FinishNav133
+1:18:38 Tab7 PageLoad
+1:21:16 Tab7 StartNav134 #typed
+1:21:16 Tab7 FinishNav134
+1:21:16 Tab7 PageLoad
+1:24:28 Tab7 StartNav135 #typed
+1:24:28 Tab7 FinishNav135
+1:24:28 Tab7 PageLoad
+1:24:54 Tab7 StartNav136 #typed
+1:24:54 Tab7 FinishNav136
+1:24:54 Tab7 PageLoad
+1:24:56 Tab7 StartNav137 #typed
+1:24:56 Tab7 FinishNav137
+1:24:56 Tab7 PageLoad
+1:24:57 Tab7 StartNav138 #typed
+1:24:57 Tab7 FinishNav138
+1:24:57 Tab7 PageLoad
+1:33:48 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

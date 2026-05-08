@@ -1,0 +1,8 @@
+package com.app.client;
+
+@FeignClient(name = "user-service")
+public interface UserClient {
+
+    @GetMapping("/user")
+    String getUser();
+}
